@@ -1,5 +1,7 @@
 # Protocolo Request-Reply sobre UDP (Java)
 
+Aluno: Washington Ferreira de Melo Júnior
+
 Implementação do protocolo de requisição-resposta descrito na seção 5.2 de
 *Sistemas Distribuídos: Conceitos e Projeto* (Coulouris et al.), usando
 `DatagramSocket`, sem bibliotecas externas.
